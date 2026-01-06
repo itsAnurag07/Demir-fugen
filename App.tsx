@@ -141,7 +141,7 @@ const App: React.FC = () => {
           <div className="max-w-7xl mx-auto">
             <div className="text-center mb-20">
               <h2 className="text-4xl md:text-5xl font-extrabold font-display text-secondary mb-4">
-                Referenzen & <span className="text-primary">Projekte</span>
+                Referenzen & <span className="text-primary">Projektes</span>
               </h2>
               <div className="w-24 h-1.5 bg-primary mx-auto mb-6"></div>
               <p className="text-gray-600 max-w-2xl mx-auto text-lg leading-relaxed">
